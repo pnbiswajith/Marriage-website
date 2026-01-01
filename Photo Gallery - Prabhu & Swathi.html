@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<!-- saved from url=(0034)http://localhost:8000/gallery.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery - Prabhu &amp; Swathi</title>
+    <link rel="stylesheet" href="./Photo Gallery - Prabhu &amp; Swathi_files/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./Photo Gallery - Prabhu &amp; Swathi_files/css2" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">Prabhu &amp; Swathi</div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">☰</button>
+            <nav class="nav" id="mainNav">
+                <a href="http://localhost:8000/index.html" class="nav-link">Home</a>
+                <a href="http://localhost:8000/gallery.html" class="nav-link active">Gallery</a>
+                <a href="http://localhost:8000/special-moments.html" class="nav-link">Special Moments</a>
+                <a href="http://localhost:8000/timeline.html" class="nav-link">Timeline</a>
+                <a href="http://localhost:8000/downloads.html" class="nav-link">Downloads</a>
+                <a href="http://localhost:8000/about.html" class="nav-link">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="page-header">
+            <div class="container">
+                <h1 class="page-title">Photo Gallery</h1>
+                <p class="page-subtitle">Browse through our wedding day collections. Click on any album to view all photos.</p>
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <div class="container">
+                <!-- Featured Images Section -->
+                <div class="featured-section" id="featuredSection" style="display: none;">
+                    <h2 class="featured-title">Featured Moments</h2>
+                    <div class="featured-images-grid" id="featuredImagesGrid">
+                        <!-- Featured images will be loaded here -->
+                    </div>
+                </div>
+                
+                <!-- Albums Section -->
+                <div class="albums-section">
+                    <h2 class="albums-section-title">Photo Albums</h2>
+                    <div class="albums-grid" id="albumsGrid"><div class="album-card" data-album="traditional">
+            <img src="./Photo Gallery - Prabhu &amp; Swathi_files/002249_235A2140.JPG" alt="Reception Images" class="album-thumbnail" onerror="this.src=&#39;data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; width=&#39;400&#39; height=&#39;300&#39;%3E%3Crect fill=&#39;%23333&#39; width=&#39;400&#39; height=&#39;300&#39;/%3E%3Ctext x=&#39;50%25&#39; y=&#39;50%25&#39; text-anchor=&#39;middle&#39; dy=&#39;.3em&#39; fill=&#39;%23D4AF37&#39; font-family=&#39;serif&#39; font-size=&#39;24&#39;%3EReception%20Images%3C/text%3E%3C/svg%3E&#39;" loading="lazy">
+            <div class="album-overlay">
+                <h3 class="album-title">Reception Images</h3>
+                <p class="album-description">Reception and celebration moments</p>
+            </div>
+            <div class="album-count">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                    <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                    <polyline points="21 15 16 10 5 21"></polyline>
+                </svg>
+                1886
+            </div>
+        </div><div class="album-card" data-album="candid">
+            <img src="./Photo Gallery - Prabhu &amp; Swathi_files/000890_DOT00835.JPG" alt="Marriage Images" class="album-thumbnail" onerror="this.src=&#39;data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; width=&#39;400&#39; height=&#39;300&#39;%3E%3Crect fill=&#39;%23333&#39; width=&#39;400&#39; height=&#39;300&#39;/%3E%3Ctext x=&#39;50%25&#39; y=&#39;50%25&#39; text-anchor=&#39;middle&#39; dy=&#39;.3em&#39; fill=&#39;%23D4AF37&#39; font-family=&#39;serif&#39; font-size=&#39;24&#39;%3EMarriage%20Images%3C/text%3E%3C/svg%3E&#39;" loading="lazy">
+            <div class="album-overlay">
+                <h3 class="album-title">Marriage Images</h3>
+                <p class="album-description">Marriage ceremony and special moments</p>
+            </div>
+            <div class="album-count">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                    <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                    <polyline points="21 15 16 10 5 21"></polyline>
+                </svg>
+                1374
+            </div>
+        </div></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="lightbox-close">×</span>
+        <span class="lightbox-prev">❮</span>
+        <span class="lightbox-next">❯</span>
+        <img class="lightbox-image" id="lightboxImage" src="http://localhost:8000/gallery.html" alt="">
+        <div class="lightbox-caption"></div>
+    </div>
+
+    <script src="./Photo Gallery - Prabhu &amp; Swathi_files/main.js.download"></script>
+    <script src="./Photo Gallery - Prabhu &amp; Swathi_files/gallery.js.download"></script>
+
+
+
+</body></html>
